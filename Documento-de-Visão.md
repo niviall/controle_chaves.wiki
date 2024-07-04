@@ -14,8 +14,18 @@ Este documento descreve os detalhes sobre as características do software Escola
 
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
-A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
-
+Demanda Crescente:
+Com a crescente preocupação com segurança e organização, instituições de ensino e empresas buscam soluções eficientes de controle de chaves.
+A necessidade de gerenciar o acesso de forma mais inteligente impulsiona o mercado.
+Organização Necessária:
+Muitas instituições enfrentam problemas com perda de chaves, atrasos e dificuldades na manutenção.
+Um sistema eficiente pode resolver esses desafios, mantendo tudo organizado.
+Economia a Longo Prazo:
+Investir em software de controle de chaves pode reduzir custos com trocas frequentes de fechaduras e cópias desnecessárias.
+A economia se acumula ao longo do tempo.
+Usabilidade Priorizada:
+Uma solução fácil de usar atrai clientes que valorizam simplicidade e eficiência.
+Interfaces intuitivas são essenciais para a adoção bem-sucedida.
 
 2.2 Instrução do problema
 |O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
