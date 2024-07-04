@@ -33,4 +33,4 @@ Interfaces intuitivas são essenciais para a adoção bem-sucedida.
 |O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
 |----------------|----------------------------------------------------------------------------|
 |que afeta|a diretoria, professores, alunos e responsáveis|
-|
+|---------|-------
