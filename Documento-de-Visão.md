@@ -22,11 +22,11 @@ A necessidade de gerenciar o acesso de forma mais inteligente impulsiona o merca
 Muitas instituições enfrentam problemas com perda de chaves, atrasos e dificuldades na manutenção.
 Um sistema eficiente pode resolver esses desafios, mantendo tudo organizado.
 
-**## 3**-Economia a Longo Prazo:****
+**## 3**-**Economia a Longo Prazo**:****
 Investir em software de controle de chaves pode reduzir custos com trocas frequentes de fechaduras e cópias desnecessárias.
-A economia se acumula ao longo do tempo.
 
-**## 4-fácil de usar atrai clientes que valorizam simplicidade e eficiência.
+## 4**A economia se acumula ao longo do tempo.**
+fácil de usar atrai clientes que valorizam simplicidade e eficiência.
 Interfaces intuitivas são essenciais para a adoção bem-sucedida.
 
 2.2 Instrução do problema
