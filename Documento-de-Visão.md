@@ -25,11 +25,7 @@ Um sistema eficiente pode resolver esses desafios, mantendo tudo organizado.
 **## 3**-**Economia a Longo Prazo**:****
 Investir em software de controle de chaves pode reduzir custos com trocas frequentes de fechaduras e cópias desnecessárias.
 
- ## 4 ## A economia se acumula ao longo do tempo.
-fácil de usar atrai clientes que valorizam simplicidade e eficiência.
-Interfaces intuitivas são essenciais para a adoção bem-sucedida.
-
-2.2 Instrução do problema
+ 2.2 Instrução do problema
 |O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
 |----------------|----------------------------------------------------------------------------|
 |**o que afeta**|a diretoria, professores, alunos e responsáveis|
