@@ -32,6 +32,6 @@ Interfaces intuitivas são essenciais para a adoção bem-sucedida.
 2.2 Instrução do problema
 |O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
 |----------------|----------------------------------------------------------------------------|
-|que afeta|a diretoria, professores, alunos e responsáveis|
-|cujo o impacto é|atrasar aula, não ter limpeza dos ambientes, não saber com quem está a chave e trocas de fechadura|
-|possivel solução:|uma aplição web para o cadastro das entregas e posse das chaves|
+|**o que afeta**|a diretoria, professores, alunos e responsáveis|
+|**cujo o impacto é**|atrasar aula, não ter limpeza dos ambientes, não saber com quem está a chave e trocas de fechadura|
+|**possivel solução:**|uma aplição web para o cadastro das entregas e posse das chaves|
