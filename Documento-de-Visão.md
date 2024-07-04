@@ -14,17 +14,16 @@ Este documento descreve os detalhes sobre as características do software Escola
 
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
-Demanda Crescente:
+**## 1-Demanda Crescente:**
 Com a crescente preocupação com segurança e organização, instituições de ensino e empresas buscam soluções eficientes de controle de chaves.
 A necessidade de gerenciar o acesso de forma mais inteligente impulsiona o mercado.
-Organização Necessária:
+**## 2-Organização Necessária:**
 Muitas instituições enfrentam problemas com perda de chaves, atrasos e dificuldades na manutenção.
 Um sistema eficiente pode resolver esses desafios, mantendo tudo organizado.
-Economia a Longo Prazo:
+**## 3**-Economia a Longo Prazo:****
 Investir em software de controle de chaves pode reduzir custos com trocas frequentes de fechaduras e cópias desnecessárias.
 A economia se acumula ao longo do tempo.
-Usabilidade Priorizada:
-Uma solução fácil de usar atrai clientes que valorizam simplicidade e eficiência.
+**## 4-fácil de usar atrai clientes que valorizam simplicidade e eficiência.
 Interfaces intuitivas são essenciais para a adoção bem-sucedida.
 
 2.2 Instrução do problema
