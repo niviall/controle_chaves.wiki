@@ -31,3 +31,5 @@ Investir em software de controle de chaves pode reduzir custos com trocas freque
 |**o que afeta**|a diretoria, professores, alunos e responsáveis|
 |**cujo o impacto é**|atrasar aula, não ter limpeza dos ambientes, não saber com quem está a chave e trocas de fechadura|
 |**possivel solução:**|uma aplição web para o cadastro das entregas e posse das chaves|
+
+2.3 Instrução de posição do produto
