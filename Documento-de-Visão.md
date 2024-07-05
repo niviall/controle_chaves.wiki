@@ -25,7 +25,7 @@ Um sistema eficiente pode resolver esses desafios, mantendo tudo organizado.
 **## 3**-**Economia a Longo Prazo**:****
 Investir em software de controle de chaves pode reduzir custos com trocas frequentes de fechaduras e cópias desnecessárias.
 
- 2.2 Instrução do problema
+ ### 2.2 Instrução do problema
 |O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
 |----------------|----------------------------------------------------------------------------|
 |**o que afeta**|a diretoria, professores, alunos e responsáveis|
@@ -33,3 +33,11 @@ Investir em software de controle de chaves pode reduzir custos com trocas freque
 |**possivel solução:**|uma aplição web para o cadastro das entregas e posse das chaves|
 
 ### # 2.3 Instrução de posição do produto**
+
+|PARA     |OS SERVIDORES E ALUNOS |
+|---------|------------------------|
+|QUE      |NECESSITAM DE UMA FERRAMENTA PARA O CONTROLE DE ENTREGA E POSSE DAS CHAVES|
+|O        |PROJETO KEYS É UMA APLICAÇÃO WEB|
+|DIFERENTE| METÓDO ATUAL E MANUAL|
+|NOSSO PRODUTO | É UMA ALTERNATIVA SEGURA E EFICIENTE PARA O CONTROLE DE ENTREGA/POSSE DAS CHAVES|
+  
