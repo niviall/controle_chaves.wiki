@@ -31,6 +31,13 @@ VIGILANTE|O RESPONSÁVEL POR CONSULTAR A POSSE DAS CHAVES
  |- AUTORIZAR A POSSE DAS CHAVES |SOLICITAR UMA REQUISIÇÃO DAS POSSES DAS CHAVES .
  | - MANTER CHAVE|	CADASTRAR,EDITAR,REMOVER E ATUALIZAR.
  |- RETIRAR A POSSE DAS CHAVES| COM O CADASTRO FINALIZADO,FAZER O REGISTRO DE RETIRADA.
+#  3.visão lógica
+![nivia drawio](https://github.com/user-attachments/assets/22c8cd15-a86a-48c9-b4e0-47e1036792cc)
+## 3.1 Classe
+## colaboração entre classes
+* O objetivo deste tópico é apresentar as principais colaboração entre as classes para executar suas funções dentro do sistema.
+## 3.2.1 Cartão CRC
+
 
 
 
