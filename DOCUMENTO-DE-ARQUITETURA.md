@@ -37,7 +37,25 @@ VIGILANTE|O RESPONSÁVEL POR CONSULTAR A POSSE DAS CHAVES
 ## colaboração entre classes
 * O objetivo deste tópico é apresentar as principais colaboração entre as classes para executar suas funções dentro do sistema.
 ## 3.2.1 Cartão CRC
+![Captura de tela 2024-08-26 164256](https://github.com/user-attachments/assets/a37c5dab-b959-4aa7-8c5d-3b890c0f6ab4)
 
+### 3.2.2 Lógica das Responsabilidades
+**Classe:** Posse
+**Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave 
+para um usuário.
+- Verificar se o usuário(matrícula)existe.
+- Criar objeto usuário 
+- Verificar se a chave(código)existe.
+- Criar objeto chave
+- Verificar se a chave está disponível
+- Verificar se o usuário tem autorização
+- Add data de entrega da chave.
+- Mudar a Chave para indisponível.
 
+**Responsabilidade:** retirar() - Retirar a posse de uma chave de um
+ usuário.
+- cadastrar o usuário que devolveu a chave 
+- Data e hora da devolução da chave 
+- mudar status do sistema 
 
 
