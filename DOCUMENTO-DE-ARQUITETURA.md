@@ -49,13 +49,32 @@ para um usuário.
 - Criar objeto chave
 - Verificar se a chave está disponível
 - Verificar se o usuário tem autorização
+- Validar o usuário com senha
 - Add data de entrega da chave.
 - Mudar a Chave para indisponível.
 
 **Responsabilidade:** retirar() - Retirar a posse de uma chave de um
  usuário.
-- cadastrar o usuário que devolveu a chave 
-- Data e hora da devolução da chave 
-- mudar status do sistema 
+- Verificar se a chave (código) existe.
+- Add data e hora da devolução da chave. 
+- Mudar status do sistema (chave disponível).
 
+**Responsabilidade**: pesquisar() - pesquisar a posse da chave.
+- Se uma chave for informada, verificar se a chave existe
+- Exibir os dados de usuário que está com a chave
+- Caso contrário, se um usuário for informado, verificar se este usuário
+existe
+- Exibir os dados da chave que está de posse do usuário.
+
+**Responsabilidade:**  emAberto() - Listar todas as chaves não devolvidas.
+- Filtrar as posses que não tem data de devolução registrados.
+- Retorna as posses que estão em aberto.
+
+**Responsabilidade:** notificacao() - Gerar notificação para todos os usuários 
+que não devolveram as chaves.
+- Verificar todos os usuários com as posse em aberto
+- Analisar a data limite de entrega
+- notificação(email,whatsapp,sms) para os usuários que está proximo ou com o limite finalizado
+**Responsabilidade:**  transferir() - Transferir a posse de uma chave para outro usuário.
+-
 
