@@ -76,5 +76,8 @@ que não devolveram as chaves.
 - Analisar a data limite de entrega
 - notificação(email,whatsapp,sms) para os usuários que está proximo ou com o limite finalizado
 **Responsabilidade:**  transferir() - Transferir a posse de uma chave para outro usuário.
--
+- certificar-se de que a chave esta sob posse de um usuário
+- Alterar a posse da chave para um novo usuário
+- transferência de informações mutuas entre o usuário (está com a chave) e o usuário
+ que ira receber a posse.
 
